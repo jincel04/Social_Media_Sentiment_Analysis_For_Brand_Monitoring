@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ML Sentiment Analysis Lab
 
 An integrated academic project demonstrating the complete machine-learning lifecycle for customer-feedback sentiment analysis.
@@ -45,3 +46,7 @@ Open the dashboard, explain the lifecycle, inspect/upload data, view preprocessi
 ## Limitations and future work
 
 The drift signal is deliberately lightweight: it compares recent input text lengths against training data and is not a statistical guarantee. Future improvements could include better data schema selection, richer error analysis, authenticated deployment, and periodic evaluation with newly labeled data.
+=======
+# Social_Media_Sentiment_Analysis_For_Brand_Monitoring
+A sentiment analysis project that analyzes social media posts to classify opinions as positive, negative, or neutral. It helps brands monitor their online reputation, understand customer feedback, track public sentiment, and make data-driven decisions to improve brand engagement and customer satisfaction.
+>>>>>>> 30f4c52b03887c896be2cc3179b70a0d77c36c6f
