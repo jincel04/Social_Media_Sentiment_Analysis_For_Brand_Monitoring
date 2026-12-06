@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/*.joblib
+models/model_metadata.json
+runtime/*.json
+logs/*.log
+data/raw/*.csv
+
+.vercel
